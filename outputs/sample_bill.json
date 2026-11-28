@@ -1,0 +1,24 @@
+{
+  "order_id": "8d0c9ecf-329d-4798-bfe8-0bf310d304d4",
+  "created_at": "2026-11-28T05:03:49.245828Z",
+  "status": "Pending",
+  "currency": "INR",
+  "items": [
+    {
+      "item_id": "M003",
+      "item_name": "Paneer Butter Masala",
+      "unit_price": "180.00",
+      "quantity": 3,
+      "line_total": "540.00"
+    }
+  ],
+  "subtotal": "540.00",
+  "discount_rate": "0.10",
+  "discount_amount": "54.00",
+  "discounted_subtotal": "486.00",
+  "tax_rate": "0.05",
+  "tax_amount": "24.30",
+  "final_total": "510.30",
+  "rounding_policy": "ROUND_HALF_UP (2 decimal places)",
+  "disclaimer": "Simulated academic tax for prototype use only; not statutory GST."
+}

@@ -1,0 +1,93 @@
+Executed Command: .venv/bin/python -m pytest -v --tb=short
+Python Version: Python 3.15.2
+Dependency Integrity (.venv/bin/python -m pip check): No broken requirements found.
+---
+============================= test session starts ==============================
+platform darwin -- Python 3.15.2, pytest-8.4.2, pluggy-1.7.0 -- /Users/tusharpandey/Documents/CanteenFlow/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/tusharpandey/Documents/CanteenFlow
+plugins: anyio-4.16.0
+collecting ... collected 74 items
+
+tests/test_billing.py::test_billing_cases_exact_decimal[M001-1-exp_sub0-exp_disc0-exp_tax0-exp_total0] PASSED [  1%]
+tests/test_billing.py::test_billing_cases_exact_decimal[M010-1-exp_sub1-exp_disc1-exp_tax1-exp_total1] PASSED [  2%]
+tests/test_billing.py::test_billing_cases_exact_decimal[M001-5-exp_sub2-exp_disc2-exp_tax2-exp_total2] PASSED [  4%]
+tests/test_billing.py::test_billing_cases_exact_decimal[M003-3-exp_sub3-exp_disc3-exp_tax3-exp_total3] PASSED [  5%]
+tests/test_billing.py::test_round_half_up_behaviour PASSED               [  6%]
+tests/test_billing.py::test_historical_bill_unchanged_after_menu_updates PASSED [  8%]
+tests/test_billing.py::test_historical_bill_unchanged_after_config_rate_changes PASSED [  9%]
+tests/test_billing.py::test_bill_unknown_order_returns_404 PASSED        [ 10%]
+tests/test_menu.py::test_health_check PASSED                             [ 12%]
+tests/test_menu.py::test_create_list_get_menu_item PASSED                [ 13%]
+tests/test_menu.py::test_partial_menu_update PASSED                      [ 14%]
+tests/test_menu.py::test_delete_menu_item_returns_empty_204 PASSED       [ 16%]
+tests/test_menu.py::test_duplicate_menu_id_returns_409 PASSED            [ 17%]
+tests/test_menu.py::test_unknown_menu_id_returns_404[GET-/menu/UNKNOWN-None] PASSED [ 18%]
+tests/test_menu.py::test_unknown_menu_id_returns_404[PATCH-/menu/UNKNOWN-body1] PASSED [ 20%]
+tests/test_menu.py::test_unknown_menu_id_returns_404[DELETE-/menu/UNKNOWN-None] PASSED [ 21%]
+tests/test_menu.py::test_blank_id_or_name_rejected[-Valid Name] PASSED   [ 22%]
+tests/test_menu.py::test_blank_id_or_name_rejected[   -Valid Name] PASSED [ 24%]
+tests/test_menu.py::test_blank_id_or_name_rejected[M200-] PASSED         [ 25%]
+tests/test_menu.py::test_blank_id_or_name_rejected[M200-   ] PASSED      [ 27%]
+tests/test_menu.py::test_invalid_prices_rejected[0] PASSED               [ 28%]
+tests/test_menu.py::test_invalid_prices_rejected[0.00] PASSED            [ 29%]
+tests/test_menu.py::test_invalid_prices_rejected[-10.00] PASSED          [ 31%]
+tests/test_menu.py::test_invalid_prices_rejected[12.345] PASSED          [ 32%]
+tests/test_menu.py::test_invalid_prices_rejected[123456789.12] PASSED    [ 33%]
+tests/test_menu.py::test_invalid_prices_rejected[True] PASSED            [ 35%]
+tests/test_menu.py::test_invalid_prices_rejected[False] PASSED           [ 36%]
+tests/test_menu.py::test_invalid_prices_rejected[NaN] PASSED             [ 37%]
+tests/test_menu.py::test_invalid_prices_rejected[Infinity] PASSED        [ 39%]
+tests/test_menu.py::test_unexpected_fields_rejected PASSED               [ 40%]
+tests/test_menu.py::test_empty_patch_payload_rejected PASSED             [ 41%]
+tests/test_menu.py::test_explicit_null_in_patch_rejected[payload0] PASSED [ 43%]
+tests/test_menu.py::test_explicit_null_in_patch_rejected[payload1] PASSED [ 44%]
+tests/test_menu.py::test_explicit_null_in_patch_rejected[payload2] PASSED [ 45%]
+tests/test_menu.py::test_menu_item_id_cannot_be_modified PASSED          [ 47%]
+tests/test_orders.py::test_create_single_item_order PASSED               [ 48%]
+tests/test_orders.py::test_create_multiple_item_order PASSED             [ 50%]
+tests/test_orders.py::test_duplicate_item_ids_merge_quantities PASSED    [ 51%]
+tests/test_orders.py::test_merged_quantity_above_1000_rejected PASSED    [ 52%]
+tests/test_orders.py::test_empty_order_rejected PASSED                   [ 54%]
+tests/test_orders.py::test_unknown_menu_item_in_order_returns_404 PASSED [ 55%]
+tests/test_orders.py::test_unavailable_menu_item_in_order_returns_409 PASSED [ 56%]
+tests/test_orders.py::test_invalid_quantities_rejected[0] PASSED         [ 58%]
+tests/test_orders.py::test_invalid_quantities_rejected[-2] PASSED        [ 59%]
+tests/test_orders.py::test_invalid_quantities_rejected[1.5] PASSED       [ 60%]
+tests/test_orders.py::test_invalid_quantities_rejected[True] PASSED      [ 62%]
+tests/test_orders.py::test_invalid_quantities_rejected[False] PASSED     [ 63%]
+tests/test_orders.py::test_invalid_quantities_rejected[2] PASSED         [ 64%]
+tests/test_orders.py::test_invalid_quantities_rejected[1001] PASSED      [ 66%]
+tests/test_orders.py::test_unknown_order_id_returns_404 PASSED           [ 67%]
+tests/test_orders.py::test_list_and_retrieve_orders PASSED               [ 68%]
+tests/test_orders.py::test_valid_status_lifecycle_to_completed PASSED    [ 70%]
+tests/test_orders.py::test_cancellation_from_permitted_states_and_terminal_lock[Pending] PASSED [ 71%]
+tests/test_orders.py::test_cancellation_from_permitted_states_and_terminal_lock[Preparing] PASSED [ 72%]
+tests/test_orders.py::test_invalid_status_transitions_return_409[Pending-Ready] PASSED [ 74%]
+tests/test_orders.py::test_invalid_status_transitions_return_409[Pending-Completed] PASSED [ 75%]
+tests/test_orders.py::test_invalid_status_transitions_return_409[Preparing-Completed] PASSED [ 77%]
+tests/test_orders.py::test_invalid_status_transitions_return_409[Ready-Cancelled] PASSED [ 78%]
+tests/test_orders.py::test_invalid_status_transitions_return_409[Ready-Preparing] PASSED [ 79%]
+tests/test_orders.py::test_failed_order_leaves_register_unchanged PASSED [ 81%]
+tests/test_orders.py::test_order_remains_readable_after_menu_item_deletion PASSED [ 82%]
+tests/test_storage.py::test_missing_json_files_initialize_on_startup PASSED [ 83%]
+tests/test_storage.py::test_existing_valid_json_preserved_on_startup PASSED [ 85%]
+tests/test_storage.py::test_invalid_existing_json_rejected_without_overwriting[] PASSED [ 86%]
+tests/test_storage.py::test_invalid_existing_json_rejected_without_overwriting[{invalid json] PASSED [ 87%]
+tests/test_storage.py::test_invalid_existing_json_rejected_without_overwriting[[1, 2, 3]] PASSED [ 89%]
+tests/test_storage.py::test_invalid_existing_json_rejected_without_overwriting[{"wrong_key": []}] PASSED [ 90%]
+tests/test_storage.py::test_invalid_existing_json_rejected_without_overwriting[{"items": [{"item_id": "M1", "name": "Bad", "price": "-5.00", "is_available": true}]}] PASSED [ 91%]
+tests/test_storage.py::test_invalid_existing_json_rejected_without_overwriting[{"items": [{"item_id": "M1", "name": "A", "price": "10.00", "is_available": true}, {"item_id": "M1", "name": "B", "price": "20.00", "is_available": true}]}] PASSED [ 93%]
+tests/test_storage.py::test_failed_os_replace_preserves_original_and_cleans_temp PASSED [ 94%]
+tests/test_storage.py::test_storage_exception_returns_safe_http_500 PASSED [ 95%]
+tests/test_storage.py::test_orders_persist_across_independent_app_instances PASSED [ 97%]
+tests/test_storage.py::test_shared_locks_across_store_instances_same_path PASSED [ 98%]
+tests/test_storage.py::test_concurrent_order_creation_single_process PASSED [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.15/site-packages/fastapi/testclient.py:1
+  /Users/tusharpandey/Documents/CanteenFlow/.venv/lib/python3.15/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 74 passed, 1 warning in 0.65s =========================

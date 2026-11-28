@@ -1,0 +1,52 @@
+{
+  "orders": [
+    {
+      "order_id": "a830740a-9043-478f-8125-21ba85407505",
+      "status": "Pending",
+      "created_at": "2026-11-28T10:17:48.046415Z",
+      "items": [
+        {
+          "item_id": "M008",
+          "item_name": "Mango Lassi",
+          "unit_price": "70.00",
+          "quantity": 1
+        }
+      ],
+      "discount_threshold": "500.00",
+      "discount_rate": "0.10",
+      "simulated_tax_rate": "0.05"
+    },
+    {
+      "order_id": "8d952d4f-acdb-4f5e-be3a-9582d196b502",
+      "status": "Pending",
+      "created_at": "2026-11-28T10:18:13.614337Z",
+      "items": [
+        {
+          "item_id": "M008",
+          "item_name": "Mango Lassi",
+          "unit_price": "70.00",
+          "quantity": 1
+        }
+      ],
+      "discount_threshold": "500.00",
+      "discount_rate": "0.10",
+      "simulated_tax_rate": "0.05"
+    },
+    {
+      "order_id": "455c79fa-bcea-4025-86a4-a6d1e70f9ef8",
+      "status": "Pending",
+      "created_at": "2026-11-28T10:20:23.049558Z",
+      "items": [
+        {
+          "item_id": "M006",
+          "item_name": "Samosa Plate",
+          "unit_price": "35.00",
+          "quantity": 1
+        }
+      ],
+      "discount_threshold": "500.00",
+      "discount_rate": "0.10",
+      "simulated_tax_rate": "0.05"
+    }
+  ]
+}
